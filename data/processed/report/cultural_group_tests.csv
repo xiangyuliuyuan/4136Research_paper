@@ -1,0 +1,11 @@
+﻿variable,n_groups,ANOVA_F,ANOVA_p,KW_H,KW_p,note
+read_DOC001_reading_velocity,3,1.118,0.4337,3.571,0.1677,"每组 n = [4, 1, 1]"
+read_DOC002_reading_velocity,3,3.459,0.1663,3.571,0.1677,"每组 n = [4, 1, 1]"
+read_DOC003_reading_velocity,3,0.959,0.4765,2.5,0.2865,"每组 n = [4, 1, 1]"
+read_DOC001_reading_intensity,3,0.007,0.9934,1.0,0.6065,"每组 n = [4, 1, 1]"
+read_DOC002_reading_intensity,3,1.005,0.4635,3.571,0.1677,"每组 n = [4, 1, 1]"
+read_DOC003_reading_intensity,3,0.602,0.6026,2.5,0.2865,"每组 n = [4, 1, 1]"
+ret_MRR_base,4,,,,,全组恒等（无方差），无法检验
+ret_MAP_base,4,,,,,全组恒等（无方差），无法检验
+ret_MRR_boost,4,0.222,0.8795,0.76,0.859,"每组 n = [5, 5, 5, 5]"
+ret_MAP_boost,4,0.279,0.8396,1.485,0.6858,"每组 n = [5, 5, 5, 5]"

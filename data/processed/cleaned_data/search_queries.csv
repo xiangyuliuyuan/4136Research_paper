@@ -1,0 +1,81 @@
+﻿participantID,queryId,queryText,queryStartUnixMs,queryEndUnixMs,queryDuration,timeout
+M004,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797322807014,1797322927003,120.0008,True
+M004,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797322927009,1797323025104,98.10052,False
+M004,Q3,What values are taught at school to support respectful communication in diverse communities?,1797323025110,1797323100152,75.04755,False
+M004,Q4,What simple daily habits help people get along well with those around them?,1797323100158,1797323209379,109.2271,False
+U002,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797320590181,1797320680331,90.16241,False
+U002,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797320680337,1797320737879,57.548,False
+U002,Q3,What values are taught at school to support respectful communication in diverse communities?,1797320737885,1797320780371,42.49005,False
+U002,Q4,What simple daily habits help people get along well with those around them?,1797320780377,1797320824410,44.04004,False
+M001,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797327297400,1797327417399,120.0106,True
+M001,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797327417405,1797327515334,97.93542,False
+M001,Q3,What values are taught at school to support respectful communication in diverse communities?,1797327515340,1797327594603,79.26782,False
+M001,Q4,What simple daily habits help people get along well with those around them?,1797327594608,1797327663369,68.76538,False
+I004,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797340642065,1797340746966,104.9178,False
+I004,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797340746972,1797340785582,38.6156,False
+I004,Q3,What values are taught at school to support respectful communication in diverse communities?,1797340785587,1797340825523,39.94894,False
+I004,Q4,What simple daily habits help people get along well with those around them?,1797340825531,1797340852296,26.76611,False
+I005,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797342087631,1797342168759,81.13837,False
+I005,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797342168765,1797342273144,104.3923,False
+I005,Q3,What values are taught at school to support respectful communication in diverse communities?,1797342273150,1797342345183,72.03021,False
+I005,Q4,What simple daily habits help people get along well with those around them?,1797342345189,1797342411320,66.13739,False
+I006,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797343256235,1797343351219,94.99509,False
+I006,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797343351225,1797343412924,61.71179,False
+I006,Q3,What values are taught at school to support respectful communication in diverse communities?,1797343412931,1797343466551,53.6203,False
+I006,Q4,What simple daily habits help people get along well with those around them?,1797343466557,1797343517140,50.5896,False
+I008,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797344190841,1797344260486,69.65427,False
+I008,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797344260492,1797344321645,61.16766,False
+I008,Q3,What values are taught at school to support respectful communication in diverse communities?,1797344321651,1797344384127,62.47482,False
+I008,Q4,What simple daily habits help people get along well with those around them?,1797344384133,1797344418621,34.4931,False
+I009,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797345517946,1797345637945,120.0102,True
+I009,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797345637951,1797345696742,58.79761,False
+I009,Q3,What values are taught at school to support respectful communication in diverse communities?,1797345696749,1797345740300,43.55884,False
+I009,Q4,What simple daily habits help people get along well with those around them?,1797345740306,1797345799697,59.39679,False
+M005,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797346610313,1797346711835,101.5239,False
+M005,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797346711841,1797346784332,72.49854,False
+M005,Q3,What values are taught at school to support respectful communication in diverse communities?,1797346784337,1797346857753,73.41907,False
+M005,Q4,What simple daily habits help people get along well with those around them?,1797346857758,1797346919623,61.87036,False
+C001,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797403926540,1797404046538,120.0181,True
+C001,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797404046544,1797404149685,103.14,False
+C001,Q3,What values are taught at school to support respectful communication in diverse communities?,1797404149691,1797404252277,102.5918,False
+C001,Q4,What simple daily habits help people get along well with those around them?,1797404252284,1797404372286,120.0106,True
+C002,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797406328842,1797406448842,120.0183,True
+C002,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797406448848,1797406544070,95.22174,False
+C002,Q3,What values are taught at school to support respectful communication in diverse communities?,1797406544076,1797406595838,51.76648,False
+C002,Q4,What simple daily habits help people get along well with those around them?,1797406595844,1797406690645,94.81506,False
+U003,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797420289601,1797420390444,100.8536,False
+U003,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797420390450,1797420470404,79.95923,False
+U003,Q3,What values are taught at school to support respectful communication in diverse communities?,1797420470409,1797420521837,51.43323,False
+U003,Q4,What simple daily habits help people get along well with those around them?,1797420521842,1797420576391,54.55383,False
+C004,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797478600180,1797478720179,120.009765625,True
+C004,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797478720185,1797478840190,120.00933837890624,True
+C004,Q3,What values are taught at school to support respectful communication in diverse communities?,1797478840197,1797478960190,120.0001220703125,True
+C004,Q4,What simple daily habits help people get along well with those around them?,1797478960196,1797479080201,120.01129150390624,True
+C005,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797486745846,1797486865847,120.0096,True
+C005,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797486865853,1797486969085,103.2391,False
+C005,Q3,What values are taught at school to support respectful communication in diverse communities?,1797486969090,1797487050993,81.90649,False
+C005,Q4,What simple daily habits help people get along well with those around them?,1797487050998,1797487122465,71.48083,False
+C006,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797489345003,1797489449711,104.7102,False
+C006,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797489449717,1797489492348,42.63715,False
+C006,Q3,What values are taught at school to support respectful communication in diverse communities?,1797489492354,1797489565689,73.34174,False
+C006,Q4,What simple daily habits help people get along well with those around them?,1797489565695,1797489612879,47.19122,False
+M002,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797776926506,1797777010053,83.56519,False
+M002,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797777010059,1797777091136,81.07593,False
+M002,Q3,What values are taught at school to support respectful communication in diverse communities?,1797777091141,1797777174937,83.80115,False
+M002,Q4,What simple daily habits help people get along well with those around them?,1797777174943,1797777245807,70.87054,False
+M003,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797778866416,1797778969877,103.4695,False
+M003,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797778969882,1797779071008,101.1323,False
+M003,Q3,What values are taught at school to support respectful communication in diverse communities?,1797779071014,1797779180082,109.073,False
+M003,Q4,What simple daily habits help people get along well with those around them?,1797779180087,1797779249605,69.52252,False
+U004,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797781967431,1797782072274,104.8432,False
+U004,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797782072280,1797782154483,82.21771,False
+U004,Q3,What values are taught at school to support respectful communication in diverse communities?,1797782154489,1797782261060,106.5692,False
+U004,Q4,What simple daily habits help people get along well with those around them?,1797782261065,1797782341308,80.24829,False
+U005,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797783833961,1797783953963,120.0101,True
+U005,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797783953968,1797784044257,90.29529,False
+U005,Q3,What values are taught at school to support respectful communication in diverse communities?,1797784044263,1797784149250,104.9844,False
+U005,Q4,What simple daily habits help people get along well with those around them?,1797784149256,1797784242701,93.45959,False
+U001,Q1,What social norms help communities reduce disagreement and maintain peaceful interactions?,1797784957649,1797785070401,112.7691,False
+U001,Q2,What communal customs bring people together and strengthen group bonds during seasonal celebrations?,1797785070407,1797785180576,110.167,False
+U001,Q3,What values are taught at school to support respectful communication in diverse communities?,1797785180581,1797785288647,108.0712,False
+U001,Q4,What simple daily habits help people get along well with those around them?,1797785288653,1797785393520,104.8743,False

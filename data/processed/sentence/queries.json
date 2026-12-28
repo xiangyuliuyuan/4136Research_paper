@@ -1,0 +1,248 @@
+[
+  {
+    "queryId": "Q1",
+    "queryText": "What social norms help communities reduce disagreement and maintain peaceful interactions?",
+    "standardRelevantDocumentIDs": [
+      "M1",
+      "D1",
+      "D6",
+      "D11",
+      "D16"
+    ],
+    "bm25Top10": [
+      {
+        "rank": 1,
+        "documentID": "M1",
+        "bm25Score": 5.3739
+      },
+      {
+        "rank": 2,
+        "documentID": "D1",
+        "bm25Score": 4.2414
+      },
+      {
+        "rank": 3,
+        "documentID": "D17",
+        "bm25Score": 4.0534
+      },
+      {
+        "rank": 4,
+        "documentID": "D6",
+        "bm25Score": 3.4494
+      },
+      {
+        "rank": 5,
+        "documentID": "D13",
+        "bm25Score": 2.9307
+      },
+      {
+        "rank": 6,
+        "documentID": "D11",
+        "bm25Score": 1.9694
+      },
+      {
+        "rank": 7,
+        "documentID": "D12",
+        "bm25Score": 1.2765
+      },
+      {
+        "rank": 8,
+        "documentID": "D16",
+        "bm25Score": 1.1066
+      },
+      {
+        "rank": 9,
+        "documentID": "D7",
+        "bm25Score": 0.1967
+      },
+      {
+        "rank": 10,
+        "documentID": "D2",
+        "bm25Score": 0.178
+      }
+    ]
+  },
+  {
+    "queryId": "Q2",
+    "queryText": "What communal customs bring people together and strengthen group bonds during seasonal celebrations?",
+    "standardRelevantDocumentIDs": [
+      "M2",
+      "D2",
+      "D7",
+      "D12",
+      "D20"
+    ],
+    "bm25Top10": [
+      {
+        "rank": 1,
+        "documentID": "M2",
+        "bm25Score": 6.2563
+      },
+      {
+        "rank": 2,
+        "documentID": "D12",
+        "bm25Score": 3.4494
+      },
+      {
+        "rank": 3,
+        "documentID": "D2",
+        "bm25Score": 3.3094
+      },
+      {
+        "rank": 4,
+        "documentID": "D7",
+        "bm25Score": 2.5986
+      },
+      {
+        "rank": 5,
+        "documentID": "D13",
+        "bm25Score": 2.5232
+      },
+      {
+        "rank": 6,
+        "documentID": "D11",
+        "bm25Score": 1.6143
+      },
+      {
+        "rank": 7,
+        "documentID": "D6",
+        "bm25Score": 1.5548
+      },
+      {
+        "rank": 8,
+        "documentID": "D1",
+        "bm25Score": 1.4524
+      },
+      {
+        "rank": 9,
+        "documentID": "D16",
+        "bm25Score": 1.3888
+      },
+      {
+        "rank": 10,
+        "documentID": "D20",
+        "bm25Score": 0.0
+      }
+    ]
+  },
+  {
+    "queryId": "Q3",
+    "queryText": "What values are taught at school to support respectful communication in diverse communities?",
+    "standardRelevantDocumentIDs": [
+      "M3",
+      "D3",
+      "D9",
+      "D13",
+      "D18"
+    ],
+    "bm25Top10": [
+      {
+        "rank": 1,
+        "documentID": "D13",
+        "bm25Score": 10.2935
+      },
+      {
+        "rank": 2,
+        "documentID": "D16",
+        "bm25Score": 5.305
+      },
+      {
+        "rank": 3,
+        "documentID": "M3",
+        "bm25Score": 4.7232
+      },
+      {
+        "rank": 4,
+        "documentID": "D18",
+        "bm25Score": 2.8271
+      },
+      {
+        "rank": 5,
+        "documentID": "D3",
+        "bm25Score": 2.5545
+      },
+      {
+        "rank": 6,
+        "documentID": "D9",
+        "bm25Score": 2.2829
+      },
+      {
+        "rank": 7,
+        "documentID": "D11",
+        "bm25Score": 2.1158
+      },
+      {
+        "rank": 8,
+        "documentID": "D6",
+        "bm25Score": 1.9788
+      },
+      {
+        "rank": 9,
+        "documentID": "D2",
+        "bm25Score": 1.8985
+      },
+      {
+        "rank": 10,
+        "documentID": "D1",
+        "bm25Score": 0.412
+      }
+    ]
+  },
+  {
+    "queryId": "Q4",
+    "queryText": "What simple daily habits help people get along well with those around them?",
+    "standardRelevantDocumentIDs": [],
+    "bm25Top10": [
+      {
+        "rank": 1,
+        "documentID": "D4",
+        "bm25Score": 3.9452
+      },
+      {
+        "rank": 2,
+        "documentID": "D7",
+        "bm25Score": 3.459
+      },
+      {
+        "rank": 3,
+        "documentID": "D17",
+        "bm25Score": 2.7398
+      },
+      {
+        "rank": 4,
+        "documentID": "D12",
+        "bm25Score": 2.2664
+      },
+      {
+        "rank": 5,
+        "documentID": "D20",
+        "bm25Score": 1.838
+      },
+      {
+        "rank": 6,
+        "documentID": "D5",
+        "bm25Score": 1.3888
+      },
+      {
+        "rank": 7,
+        "documentID": "D10",
+        "bm25Score": 0.0
+      },
+      {
+        "rank": 8,
+        "documentID": "D14",
+        "bm25Score": 0.0
+      },
+      {
+        "rank": 9,
+        "documentID": "D15",
+        "bm25Score": 0.0
+      },
+      {
+        "rank": 10,
+        "documentID": "D19",
+        "bm25Score": 0.0
+      }
+    ]
+  }
+]

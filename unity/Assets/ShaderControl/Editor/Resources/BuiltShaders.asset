@@ -1,0 +1,3531 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75691fe4a49db4a21986bd2b7ebe85e1, type: 3}
+  m_Name: BuiltShaders
+  m_EditorClassIdentifier: 
+  creationDateTicks: 639329430476762842
+  shaders:
+  - name: Universal Render Pipeline/Lit
+    simpleName: Lit
+    isExpanded: 1
+    includeInBuild: 1
+    keywords:
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: _ALPHAPREMULTIPLY_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _CASTING_PUNCTUAL_LIGHT_SHADOW
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _EMISSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GBUFFER_NORMALS_OCT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LIGHT_COOKIES
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _OCCLUSIONMAP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BLENDING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BOX_PROJECTION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SCREEN_SPACE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: _SURFACE_TYPE_TRANSPARENT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DYNAMICLIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS_VERTEX
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _NORMALMAP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _METALLICSPECGLOSSMAP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SPECULAR_SETUP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _PARALLAXMAP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SPECGLOSSMAP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: EVALUATE_SH_VERTEX
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LOD_FADE_CROSSFADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT_MEDIUM
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader
+  - name: Raygeas/Suntail Surface
+    simpleName: Suntail Surface
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: _BLENDNORMALS_ON
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: _CASTING_PUNCTUAL_LIGHT_SHADOW
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: _COVERAGEON_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _COVERAGESMOOTHNESSSOURCE_ALBEDO_ALPHA
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _COVERAGESMOOTHNESSSOURCE_SMOOTHNESS_ALPHA
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _COVERAGESMOOTHNESSSOURCE_SMOOTHNESS_R
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GBUFFER_NORMALS_OCT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LIGHT_COOKIES
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _OVERLAYMETHOD_VERTEX_POSITION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _OVERLAYMETHOD_WORLD_NORMAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BLENDING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BOX_PROJECTION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SCREEN_SPACE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: _SMOOTHNESSSOURCE_ALBEDO_ALPHA
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SMOOTHNESSSOURCE_METALLIC_ALPHA
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SMOOTHNESSSOURCE_METALLIC_R
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DYNAMICLIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: INSTANCING_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LOD_FADE_CROSSFADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/HIGHLANDS - Stylized Environment/Shaders/Highlands_Surface.shader
+  - name: Raygeas/Suntail Foliage
+    simpleName: Suntail Foliage
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _CASTING_PUNCTUAL_LIGHT_SHADOW
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _COLOR2ENABLE_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ENABLEWIND_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GBUFFER_NORMALS_OCT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LIGHT_COOKIES
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: _LOCKBYVCOORDINATES_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BLENDING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BOX_PROJECTION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SCREEN_SPACE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SECONDCOLOROVERLAYTYPE_UV
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SECONDCOLOROVERLAYTYPE_VERTEX_POSITION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SECONDCOLOROVERLAYTYPE_WORLD_POSITION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: _SMOOTHNESSSOURCE_SMOOTHNESS_ALPHA
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SMOOTHNESSSOURCE_SMOOTHNESS_R
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DYNAMICLIGHTMAP_ON
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: INSTANCING_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LOD_FADE_CROSSFADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/HIGHLANDS - Stylized Environment/Shaders/Highlands_Foliage.shader
+  - name: Hidden/Universal Render Pipeline/StencilDeferred
+    simpleName: StencilDeferred
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _CLEAR_STENCIL_PARTIAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _DEFERRED_FIRST_LIGHT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _DEFERRED_MAIN_LIGHT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _DEFERRED_MIXED_LIGHTING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _DEFERRED_STENCIL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _DIRECTIONAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _FOG
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GBUFFER_NORMALS_OCT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LIGHT_COOKIES
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LIT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _POINT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SCREEN_SPACE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SIMPLELIT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SPOT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SSAO_ONLY
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Utils/StencilDeferred.shader
+  - name: Universal Render Pipeline/Simple Lit
+    simpleName: Simple Lit
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _CASTING_PUNCTUAL_LIGHT_SHADOW
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GBUFFER_NORMALS_OCT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GLOSSINESS_FROM_BASE_ALPHA
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LIGHT_COOKIES
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SCREEN_SPACE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SPECULAR_COLOR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DYNAMICLIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS_VERTEX
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: EVALUATE_SH_VERTEX
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT_MEDIUM
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LOD_FADE_CROSSFADE
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/SimpleLit.shader
+  - name: Universal Render Pipeline/Terrain/Lit
+    simpleName: Lit
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ALPHATEST_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _CASTING_PUNCTUAL_LIGHT_SHADOW
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GBUFFER_NORMALS_OCT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LIGHT_COOKIES
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MIXED_LIGHTING_SUBTRACTIVE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _NORMALMAP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BLENDING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SCREEN_SPACE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _TERRAIN_INSTANCED_PERPIXEL_NORMAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DYNAMICLIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Terrain/TerrainLit.shader
+  - name: Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)
+    simpleName: Lit (Base Pass)
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ALPHATEST_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GBUFFER_NORMALS_OCT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LIGHT_COOKIES
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MIXED_LIGHTING_SUBTRACTIVE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _NORMALMAP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BLENDING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SCREEN_SPACE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _TERRAIN_INSTANCED_PERPIXEL_NORMAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DYNAMICLIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Terrain/TerrainLitBase.shader
+  - name: Standard
+    simpleName: Standard
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: DIRECTIONAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRECTIONAL_COOKIE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DYNAMICLIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTPROBE_SH
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: POINT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: POINT_COOKIE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_CUBE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_DEPTH
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SCREEN
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SPOT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_HDR_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: VERTEXLIGHT_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _EMISSION
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Universal Render Pipeline/Terrain/Lit (Add Pass)
+    simpleName: Lit (Add Pass)
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ALPHATEST_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GBUFFER_NORMALS_OCT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LIGHT_COOKIES
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MIXED_LIGHTING_SUBTRACTIVE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _NORMALMAP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BLENDING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SCREEN_SPACE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _TERRAIN_INSTANCED_PERPIXEL_NORMAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Terrain/TerrainLitAdd.shader
+  - name: Raygeas/Suntail Water
+    simpleName: Suntail Water
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ENABLEFOAM_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GBUFFER_NORMALS_OCT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LIGHT_COOKIES
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BLENDING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BOX_PROJECTION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SCREEN_SPACE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DYNAMICLIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/HIGHLANDS - Stylized Environment/Shaders/Highlands_Water.shader
+  - name: Legacy Shaders/Diffuse
+    simpleName: Diffuse
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: DIRECTIONAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRECTIONAL_COOKIE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DYNAMICLIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTPROBE_SH
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: POINT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: POINT_COOKIE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SCREEN
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SPOT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_HDR_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: VERTEXLIGHT_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Shader Graphs/HightlightGlowMaterial
+    simpleName: HightlightGlowMaterial
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LIGHT_COOKIES
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _CASTING_PUNCTUAL_LIGHT_SHADOW
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BLENDING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS_VERTEX
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DYNAMICLIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: EVALUATE_SH_VERTEX
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT_MEDIUM
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/Materials/HightlightGlowMaterial.shadergraph
+  - name: Hidden/TerrainEngine/Details/UniversalPipeline/Vertexlit
+    simpleName: Vertexlit
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GBUFFER_NORMALS_OCT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LIGHT_COOKIES
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MIXED_LIGHTING_SUBTRACTIVE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SCREEN_SPACE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Terrain/TerrainDetailLit.shader
+  - name: Standard (Specular setup)
+    simpleName: Standard (Specular setup)
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: DIRECTIONAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTPROBE_SH
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _EMISSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SCREEN
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: VERTEXLIGHT_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: POINT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SPOT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: POINT_COOKIE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRECTIONAL_COOKIE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_DEPTH
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_CUBE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_HDR_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 0
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/TerrainEngine/Details/UniversalPipeline/WavingDoublePass
+    simpleName: WavingDoublePass
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GBUFFER_NORMALS_OCT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LIGHT_COOKIES
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SCREEN_SPACE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Terrain/WavingGrass.shader
+  - name: Raygeas/Background Objects
+    simpleName: Background Objects
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _FOGON_ON
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: _LIGHT_COOKIES
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BLENDING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _REFLECTION_PROBE_BOX_PROJECTION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SCREEN_SPACE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 0
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DYNAMICLIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/HIGHLANDS - Stylized Environment/Shaders/Highlands_Background_Objects.shader
+  - name: Hidden/Universal Render Pipeline/UberPost
+    simpleName: UberPost
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _BLOOM_HQ
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _BLOOM_HQ_DIRT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _BLOOM_LQ
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _BLOOM_LQ_DIRT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _DITHERING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GAMMA_20
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _HDR_GRADING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LINEAR_TO_SRGB_CONVERSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _TONEMAP_ACES
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _TONEMAP_NEUTRAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _USE_DRAW_PROCEDURAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _FILM_GRAIN
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _CHROMATIC_ABERRATION
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/UberPost.shader
+  - name: Hidden/TerrainEngine/Details/UniversalPipeline/BillboardWavingDoublePass
+    simpleName: BillboardWavingDoublePass
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Terrain/WavingGrassBillboard.shader
+  - name: Hidden/Internal-DeferredShading
+    simpleName: Internal-DeferredShading
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: DIRECTIONAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRECTIONAL_COOKIE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: POINT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: POINT_COOKIE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_CUBE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_DEPTH
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SCREEN
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SPOT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_HDR_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-PrePassLighting
+    simpleName: Internal-PrePassLighting
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: DIRECTIONAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRECTIONAL_COOKIE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_SHADOW_MIXING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: POINT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: POINT_COOKIE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_CUBE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_DEPTH
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SCREEN
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SHADOWMASK
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SPOT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Universal Render Pipeline/Particles/Unlit
+    simpleName: Unlit
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _EMISSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _FADING_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GBUFFER_NORMALS_OCT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SCREEN_SPACE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SOFTPARTICLES_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SURFACE_TYPE_TRANSPARENT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: PROCEDURAL_INSTANCING_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Particles/ParticlesUnlit.shader
+  - name: Shader Graphs/Decal
+    simpleName: Decal
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _MAIN_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _DECAL_NORMAL_BLEND_LOW
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SHADOWS_SOFT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _MAIN_LIGHT_SHADOWS_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHTS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ADDITIONAL_LIGHT_SHADOWS
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Decal.shadergraph
+  - name: Mobile/Diffuse
+    simpleName: Diffuse
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: DIRECTIONAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTPROBE_SH
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DYNAMICLIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DIRLIGHTMAP_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: LIGHTMAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SCREEN
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: VERTEXLIGHT_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_HDR_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 0
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Legacy Shaders/VertexLit
+    simpleName: VertexLit
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: POINT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_CUBE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_DEPTH
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SPOT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Universal Render Pipeline/ScreenSpaceAmbientOcclusion
+    simpleName: ScreenSpaceAmbientOcclusion
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _GBUFFER_NORMALS_OCT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ORTHOGRAPHIC
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _RECONSTRUCT_NORMAL_HIGH
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _RECONSTRUCT_NORMAL_LOW
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _RECONSTRUCT_NORMAL_MEDIUM
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SOURCE_DEPTH
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SOURCE_DEPTH_NORMALS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Utils/ScreenSpaceAmbientOcclusion.shader
+  - name: Hidden/Universal Render Pipeline/FinalPost
+    simpleName: FinalPost
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _DITHERING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _FXAA
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LINEAR_TO_SRGB_CONVERSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _POINT_SAMPLING
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _RCAS
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _USE_DRAW_PROCEDURAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _FILM_GRAIN
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/FinalPost.shader
+  - name: Hidden/Universal Render Pipeline/LensFlareDataDriven
+    simpleName: LensFlareDataDriven
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: FLARE_CIRCLE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FLARE_INVERSE_SDF
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FLARE_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FLARE_POLYGON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FLARE_HAS_OCCLUSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FLARE_OPENGL3_OR_OPENGLCORE
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/LensFlareDataDriven.shader
+  - name: Hidden/Universal Render Pipeline/CopyDepth
+    simpleName: CopyDepth
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _DEPTH_MSAA_2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _DEPTH_MSAA_4
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _DEPTH_MSAA_8
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _USE_DRAW_PROCEDURAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _OUTPUT_DEPTH
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Utils/CopyDepth.shader
+  - name: Hidden/Universal Render Pipeline/Scaling Setup
+    simpleName: Scaling Setup
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _FXAA
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _GAMMA_20
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _USE_DRAW_PROCEDURAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _FXAA_AND_GAMMA_20
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/ScalingSetup.shader
+  - name: Mobile/VertexLit
+    simpleName: VertexLit
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: POINT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SPOT
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_DEPTH
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_CUBE
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 0
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Universal/CoreBlit
+    simpleName: CoreBlit
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: BLIT_SINGLE_SLICE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DISABLE_TEXTURE2D_X_ARRAY
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: BLIT_DECODE_HDR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _LINEAR_TO_SRGB_CONVERSION
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Utils/CoreBlit.shader
+  - name: TextMeshPro/Mobile/Distance Field
+    simpleName: Distance Field
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: OUTLINE_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNDERLAY_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_UI_ALPHACLIP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_UI_CLIP_RECT
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader
+  - name: Hidden/Universal Render Pipeline/SubpixelMorphologicalAntialiasing
+    simpleName: SubpixelMorphologicalAntialiasing
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _SMAA_PRESET_HIGH
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SMAA_PRESET_LOW
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SMAA_PRESET_MEDIUM
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _USE_DRAW_PROCEDURAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/SubpixelMorphologicalAntialiasing.shader
+  - name: Hidden/TerrainEngine/CameraFacingBillboardTree
+    simpleName: CameraFacingBillboardTree
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: HPE/Outline
+    simpleName: Outline
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader
+  - name: Unlit/Color
+    simpleName: Color
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: PXR/HandRay
+    simpleName: HandRay
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Hand/Shaders/PXR_HandRay.shader
+  - name: HPE/Highlight
+    simpleName: Highlight
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_highlight.shader
+  - name: Hidden/Internal-Halo
+    simpleName: Internal-Halo
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: ShaderControl/ChromaScreen
+    simpleName: ChromaScreen
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: ENABLE_BLUE_CHANNEL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: ENABLE_GREEN_CHANNEL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: ENABLE_RED_CHANNEL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/ShaderControl/Demo/Resources/ChromaScreen.shader
+  - name: PXR_SDK/PXR_Fade
+    simpleName: PXR_Fade
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Shader/PXR_Fade.shader
+  - name: Hidden/TerrainEngine/BillboardTree
+    simpleName: BillboardTree
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: PXR/Hand
+    simpleName: Hand
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Hand/Shaders/PXR_Hand.shader
+  - name: Skybox/Procedural
+    simpleName: Procedural
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _SUNDISK_NONE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SUNDISK_SIMPLE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _SUNDISK_HIGH_QUALITY
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 0
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Universal Render Pipeline/Bloom
+    simpleName: Bloom
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _BLOOM_HQ
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _USE_DRAW_PROCEDURAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _USE_RGBM
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/Bloom.shader
+  - name: Unlit/Transparent
+    simpleName: Transparent
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: FOG_EXP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_EXP2
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: FOG_LINEAR
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: TextMeshPro/Distance Field
+    simpleName: Distance Field
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_UI_ALPHACLIP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_UI_CLIP_RECT
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/TextMesh Pro/Shaders/TMP_SDF.shader
+  - name: Hidden/Universal Render Pipeline/LutBuilderHdr
+    simpleName: LutBuilderHdr
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _TONEMAP_ACES
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _TONEMAP_NEUTRAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/LutBuilderHdr.shader
+  - name: Sprites/Default
+    simpleName: Default
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: ETC1_EXTERNAL_ALPHA
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: PIXELSNAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-ScreenSpaceShadows
+    simpleName: Internal-ScreenSpaceShadows
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: SHADOWS_SINGLE_CASCADE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SHADOWS_SPLIT_SPHERES
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Chart/Canvas/Gradient
+    simpleName: Gradient
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_UI_ALPHACLIP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_UI_CLIP_RECT
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/Bitsplash/Chart And Graph/Shaders/GradientCanvas.shader
+  - name: Chart/Canvas/Solid
+    simpleName: Solid
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_UI_ALPHACLIP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_UI_CLIP_RECT
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/Bitsplash/Chart And Graph/Shaders/SolidCanvasShader.shader
+  - name: UI/Default
+    simpleName: Default
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_UI_ALPHACLIP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_UI_CLIP_RECT
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Skybox/Cubemap Extended
+    simpleName: Cubemap Extended
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ENABLEFOG_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ENABLEROTATION_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/BOXOPHOBIC/Skybox Cubemap Extended/Core/Shaders/Skybox Cubemap Extended.shader
+  - name: Hidden/Universal Render Pipeline/TemporalAA
+    simpleName: TemporalAA
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _USE_DRAW_PROCEDURAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: TAA_LOW_PRECISION_SOURCE
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/TemporalAA.shader
+  - name: Sprites/Mask
+    simpleName: Mask
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: ETC1_EXTERNAL_ALPHA
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: PIXELSNAP_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: TextMeshPro/Sprite
+    simpleName: Sprite
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_UI_ALPHACLIP
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_UI_CLIP_RECT
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/TextMesh Pro/Shaders/TMP_Sprite.shader
+  - name: Hidden/Universal/CoreBlitColorAndDepth
+    simpleName: CoreBlitColorAndDepth
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: BLIT_SINGLE_SLICE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: DISABLE_TEXTURE2D_X_ARRAY
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Utils/CoreBlitColorAndDepth.shader
+  - name: Hidden/Universal Render Pipeline/Blit
+    simpleName: Blit
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _LINEAR_TO_SRGB_CONVERSION
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _USE_DRAW_PROCEDURAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Utils/Blit.shader
+  - name: Hidden/VideoDecodeOSX
+    simpleName: VideoDecodeOSX
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: ADJUST_TO_LINEARSPACE
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 0
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Legacy Shaders/Particles/Alpha Blended Premultiply
+    simpleName: Alpha Blended Premultiply
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: SOFTPARTICLES_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/VideoDecode
+    simpleName: VideoDecode
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: ADJUST_TO_LINEARSPACE
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Universal Render Pipeline/Sampling
+    simpleName: Sampling
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _USE_DRAW_PROCEDURAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Utils/Sampling.shader
+  - name: PXR/Neo3
+    simpleName: Neo3
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _RENDERMODE_CUTOFF
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Controller/Neo3/PXR_Neo3.shader
+  - name: Hidden/Universal Render Pipeline/XR/XROcclusionMesh
+    simpleName: XROcclusionMesh
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: XR_OCCLUSION_MESH_COMBINED
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/XR/XROcclusionMesh.shader
+  - name: Hidden/VideoDecodeAndroid
+    simpleName: VideoDecodeAndroid
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: ADJUST_TO_LINEARSPACE
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 0
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Universal Render Pipeline/Edge Adaptive Spatial Upsampling
+    simpleName: Edge Adaptive Spatial Upsampling
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _USE_DRAW_PROCEDURAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/EdgeAdaptiveSpatialUpsampling.shader
+  - name: Hidden/Internal-DeferredReflections
+    simpleName: Internal-DeferredReflections
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: UNITY_HDR_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Universal Render Pipeline/CameraMotionBlur
+    simpleName: CameraMotionBlur
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _USE_DRAW_PROCEDURAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/CameraMotionBlur.shader
+  - name: PXR/PICO4_Power
+    simpleName: PICO4_Power
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _RENDERMODE_CUTOFF
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Controller/PICO 4/Shaders/PXR_PICO4_Power.shader
+  - name: Hidden/Universal Render Pipeline/Stop NaN
+    simpleName: Stop NaN
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: _USE_DRAW_PROCEDURAL
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/StopNaN.shader
+  - name: Skybox/Cubemap Blend
+    simpleName: Cubemap Blend
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: _ENABLEROTATION_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/BOXOPHOBIC/Skybox Cubemap Extended/Core/Shaders/Skybox Cubemap Blend.shader
+  - name: Legacy Shaders/Particles/Additive
+    simpleName: Additive
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    - keyword: SOFTPARTICLES_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 0
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/CubeBlur
+    simpleName: CubeBlur
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/BlitToDepth_MSAA
+    simpleName: BlitToDepth_MSAA
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: VR/TunnelingVignette
+    simpleName: TunnelingVignette
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/Samples/XR Interaction Toolkit/2.5.2/Starter Assets/Tunneling Vignette/TunnelingVignette.shader
+  - name: Hidden/Compositing
+    simpleName: Compositing
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: SpatialFramework/Textured Fresnel/Standard
+    simpleName: Standard
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/VRTemplateAssets/Shaders/TexturedFresnelStandard.shader
+  - name: Hidden/Internal-CombineDepthNormals
+    simpleName: Internal-CombineDepthNormals
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/kMotion/CameraMotionVectors
+    simpleName: CameraMotionVectors
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/CameraMotionVectors.shader
+  - name: Hidden/BlitCopy
+    simpleName: BlitCopy
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Core/FallbackError
+    simpleName: FallbackError
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.core/Runtime/FallbackShader.shader
+  - name: Hidden/Universal Render Pipeline/FallbackError
+    simpleName: FallbackError
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Utils/FallbackError.shader
+  - name: o_com_shader_code
+    simpleName: o_com_shader_code
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Controller/PICO 4U/Shader/o_com_shader_code.shader
+  - name: Hidden/BlitCopyDepth
+    simpleName: BlitCopyDepth
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: PXR_SDK/PXR_Texture2DBlit
+    simpleName: PXR_Texture2DBlit
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Shader/PXR_Texture2DBlit.shader
+  - name: Hidden/Universal Render Pipeline/Terrain/Lit (Basemap Gen)
+    simpleName: Lit (Basemap Gen)
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Terrain/TerrainLitBasemapGen.shader
+  - name: Hidden/TerrainEngine/CrossBlendNeighbors
+    simpleName: CrossBlendNeighbors
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Nature/Tree Creator Normal Rendertex
+    simpleName: Tree Creator Normal Rendertex
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-Flare
+    simpleName: Internal-Flare
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Nature/Tree Creator Albedo Rendertex
+    simpleName: Tree Creator Albedo Rendertex
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: HPE/hand_axis
+    simpleName: hand_axis
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_axis.shader
+  - name: Hidden/BlitCopyHDRTonemap
+    simpleName: BlitCopyHDRTonemap
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/VR/BlitTexArraySliceToDepth
+    simpleName: BlitTexArraySliceToDepth
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-GUITextureBlit
+    simpleName: Internal-GUITextureBlit
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-UIRAtlasBlitCopy
+    simpleName: Internal-UIRAtlasBlitCopy
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: PXR_SDK/PXR_UnderlayHole
+    simpleName: PXR_UnderlayHole
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Shader/PXR_UnderlayHole.shader
+  - name: Hidden/VR/BlitFromTex2DToTexArraySlice
+    simpleName: BlitFromTex2DToTexArraySlice
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-DebugPattern
+    simpleName: Internal-DebugPattern
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 0
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Shader Graph/FallbackError
+    simpleName: FallbackError
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.shadergraph/Editor/Resources/Shaders/FallbackError.shader
+  - name: Hidden/Universal Render Pipeline/Debug/DebugReplacement
+    simpleName: DebugReplacement
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Debug/DebugReplacement.shader
+  - name: Hidden/Universal Render Pipeline/LutBuilderLdr
+    simpleName: LutBuilderLdr
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/LutBuilderLdr.shader
+  - name: Universal Render Pipeline/2D/Sprite-Unlit-Default
+    simpleName: Sprite-Unlit-Default
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/2D/Sprite-Unlit-Default.shader
+  - name: Hidden/TerrainEngine/TerrainLayerUtils
+    simpleName: TerrainLayerUtils
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: PXR_SDK/PXR_EyeMask
+    simpleName: PXR_EyeMask
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Shader/PXR_EyeMask.shader
+  - name: HandEditor/Transparent Outlined Hand (PrepassZ)
+    simpleName: Transparent Outlined Hand (PrepassZ)
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/TransparentOutlinedHand-PrepassZ.shader
+  - name: Hidden/Universal Render Pipeline/MaterialError
+    simpleName: MaterialError
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Utils/MaterialError.shader
+  - name: Hidden/kMotion/ObjectMotionVectors
+    simpleName: ObjectMotionVectors
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/ObjectMotionVectors.shader
+  - name: Hidden/Universal Render Pipeline/XR/XRMirrorView
+    simpleName: XRMirrorView
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/XR/XRMirrorView.shader
+  - name: Hidden/Internal-UIRDefaultWorld
+    simpleName: Internal-UIRDefaultWorld
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Skybox/Cubemap
+    simpleName: Cubemap
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/ConvertTexture
+    simpleName: ConvertTexture
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/TextCore/Distance Field SSD
+    simpleName: Distance Field SSD
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/VideoComposite
+    simpleName: VideoComposite
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-DepthNormalsTexture
+    simpleName: Internal-DepthNormalsTexture
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/TerrainEngine/PaintHeight
+    simpleName: PaintHeight
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: PXR_Debugger/Tool/Ruler
+    simpleName: Ruler
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Debugger/Prefabs/Tools/Materials/Ruler/Ruler.shader
+  - name: Hidden/CubeBlend
+    simpleName: CubeBlend
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: HPE/hand_FloorShadow
+    simpleName: hand_FloorShadow
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_floorshadow.shader
+  - name: Hidden/Internal-GUITexture
+    simpleName: Internal-GUITexture
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-GUIRoundedRect
+    simpleName: Internal-GUIRoundedRect
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-GUITextureClipText
+    simpleName: Internal-GUITextureClipText
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Nature/Tree Soft Occlusion Bark Rendertex
+    simpleName: Tree Soft Occlusion Bark Rendertex
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: PXR/G3
+    simpleName: G3
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Controller/G3/Shaders/PXR_G3.shader
+  - name: HPE/head_fade
+    simpleName: head_fade
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_head_fade.shader
+  - name: Hidden/Internal-StencilWrite
+    simpleName: Internal-StencilWrite
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/BlitToDepth
+    simpleName: BlitToDepth
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-GUIRoundedRectWithColorPerBorder
+    simpleName: Internal-GUIRoundedRectWithColorPerBorder
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-MotionVectors
+    simpleName: Internal-MotionVectors
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/FXAA3
+    simpleName: FXAA3
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/FXAA/Shaders/Fxaa3.shader
+  - name: PXR/PICO4
+    simpleName: PICO4
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Controller/PICO 4/Shaders/PXR_PICO4.shader
+  - name: Hidden/VR/BlitTexArraySliceToDepth_MSAA
+    simpleName: BlitTexArraySliceToDepth_MSAA
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-CubemapToEquirect
+    simpleName: Internal-CubemapToEquirect
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-UIRDefault
+    simpleName: Internal-UIRDefault
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/VR/BlitTexArraySlice
+    simpleName: BlitTexArraySlice
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: HPE/hand_Fade
+    simpleName: hand_Fade
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_fade.shader
+  - name: Hidden/Nature/Tree Soft Occlusion Leaves Rendertex
+    simpleName: Tree Soft Occlusion Leaves Rendertex
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/BlitCopyWithDepth
+    simpleName: BlitCopyWithDepth
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/CubeCopy
+    simpleName: CubeCopy
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-ODSWorldTexture
+    simpleName: Internal-ODSWorldTexture
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Mobile/Unlit (Supports Lightmap)
+    simpleName: Unlit (Supports Lightmap)
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 0
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/TerrainEngine/HeightBlitCopy
+    simpleName: HeightBlitCopy
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: Hidden/Internal-GUITextureClip
+    simpleName: Internal-GUITextureClip
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: DataVisualizer/Canvas/Solid
+    simpleName: Solid
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Assets/Bitsplash/Data Visualizer/Core/Shaders/DataVisualizerCanvasShader.shader
+  - name: PicoDebugger/CubeOutline
+    simpleName: CubeOutline
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Debugger/Shaders/CubeOutline.shader
+  - name: Hidden/Universal Render Pipeline/FallbackLoading
+    simpleName: FallbackLoading
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Utils/FallbackLoading.shader
+  - name: Hidden/Universal Render Pipeline/CameraMotionVectors
+    simpleName: CameraMotionVectors
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/CameraMotionVectors.shader
+  - name: PicoDebugger/UIGradationOutline
+    simpleName: UIGradationOutline
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Debugger/Shaders/UIGradationOutline.shader
+  - name: SuperSystems/Wireframe-Transparent-Culled
+    simpleName: Wireframe-Transparent-Culled
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.xr.picoxr/SpatialAudio/Samples/Resources/WireframeTransparentCulled.shader
+  - name: o_com_power_code
+    simpleName: o_com_power_code
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Controller/PICO 4U/Shader/o_com_power.shader
+  - name: Hidden/TerrainEngine/GenerateNormalmap
+    simpleName: GenerateNormalmap
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 1
+    isReadOnly: 1
+    variants: []
+    path: Resources/unity_builtin_extra
+  - name: PXR_SDK/PXR_CubemapBlit
+    simpleName: PXR_CubemapBlit
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.xr.picoxr/Assets/Resources/Shader/PXR_CubemapBlit.shader
+  - name: Hidden/Universal/HDRDebugView
+    simpleName: HDRDebugView
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Debug/HDRDebugView.shader
+  - name: Hidden/Universal Render Pipeline/ObjectMotionVectors
+    simpleName: ObjectMotionVectors
+    isExpanded: 0
+    includeInBuild: 1
+    keywords:
+    - keyword: STEREO_MULTIVIEW_ON
+      includeInBuild: 1
+      includeInVariant: 0
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/ObjectMotionVectors.shader
+  - name: Hidden/Universal/BlitHDROverlay
+    simpleName: BlitHDROverlay
+    isExpanded: 0
+    includeInBuild: 1
+    keywords: []
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/Utils/BlitHDROverlay.shader
+  - name: Hidden/Universal Render Pipeline/GaussianDepthOfField
+    simpleName: GaussianDepthOfField
+    isExpanded: 0
+    includeInBuild: 1
+    keywords: []
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/GaussianDepthOfField.shader
+  - name: Hidden/Universal Render Pipeline/DBufferClear
+    simpleName: DBufferClear
+    isExpanded: 0
+    includeInBuild: 1
+    keywords: []
+    isInternal: 0
+    isReadOnly: 0
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Runtime/Decal/DBuffer/DBufferClear.shader
+  - name: Hidden/Universal Render Pipeline/PaniniProjection
+    simpleName: PaniniProjection
+    isExpanded: 0
+    includeInBuild: 1
+    keywords: []
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/PaniniProjection.shader
+  - name: Hidden/Universal Render Pipeline/BokehDepthOfField
+    simpleName: BokehDepthOfField
+    isExpanded: 0
+    includeInBuild: 1
+    keywords: []
+    isInternal: 0
+    isReadOnly: 1
+    variants: []
+    path: Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/BokehDepthOfField.shader
+  sortType: 1
+  hideReadOnlyShaders: 0
